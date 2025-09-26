@@ -1,0 +1,135 @@
+/* General Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fef6e4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Container */
+.pricing-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Cards */
+.pricing-card {
+  border-radius: 20px;
+  padding: 40px 30px;
+  text-align: center;
+  transition: all 0.4s ease;
+  position: relative;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* Card Hover Effect */
+.pricing-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 25px 40px rgba(0,0,0,0.2);
+}
+
+/* Plan Colors */
+.pricing-card.basic {
+  background-color: #ff6f61;
+}
+
+.pricing-card.standard {
+  background-color: #3b82f6; 
+}
+
+.pricing-card.premium {
+  background-color: #9b5de5; 
+}
+
+/* Most Popular Badge */
+.pricing-card.popular::before {
+  content: 'Most Popular';
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #ffdd57;
+  color: #333;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 8px 15px;
+  border-radius: 50px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+  animation: pulse 2s infinite;
+}
+
+/* Pulse Animation for Badge */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 3px 15px rgba(0,0,0,0.2); }
+  50% { transform: scale(1.1); box-shadow: 0 6px 20px rgba(0,0,0,0.3); }
+}
+
+/* Card Text */
+.pricing-card h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.pricing-card p.price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.pricing-card ul {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.pricing-card ul li {
+  margin: 12px 0;
+  font-size: 1rem;
+}
+
+/* Buttons */
+.pricing-card button {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  color: white;
+  position: relative;
+}
+
+/* Button Colors */
+.pricing-card.basic button {
+  background: #ff3b2f; /* darker red */
+}
+
+.pricing-card.standard button {
+  background: #1d4ed8; /* darker blue */
+}
+
+.pricing-card.premium button {
+  background: #7b2cbf; /* darker purple */
+}
+
+/* Button Hover Glow */
+.pricing-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(255,255,255,0.6),
+              0 0 40px rgba(255,255,255,0.4);
+}
+
+
